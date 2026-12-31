@@ -4417,6 +4417,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C165948"
+			(at 76.2 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "A1"
 			(uuid "fb000000-0000-4000-8000-000000000002")
 		)
@@ -4534,6 +4545,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23186"
+			(at 106.68 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-000000000035")
 		)
@@ -4604,6 +4626,17 @@
 		)
 		(property "Description" ""
 			(at 106.68 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23186"
+			(at 106.68 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4690,6 +4723,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 127 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-000000000041")
 		)
@@ -4760,6 +4804,17 @@
 		)
 		(property "Description" ""
 			(at 152.4 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 152.4 90.17 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4858,6 +4913,17 @@
 			)
 		)
 		(property "MPN" "AP2112K-3.3TRG1"
+			(at 139.7 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C51118"
 			(at 139.7 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5129,6 +5195,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7519"
+			(at 59.69 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-000000000062")
 		)
@@ -5230,7 +5307,18 @@
 				)
 			)
 		)
-		(property "MPN" "ESP32-S3-WROOM-1-N8"
+		(property "MPN" "ESP32-S3-WROOM-1-N8R8"
+			(at 214.63 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2913201"
 			(at 214.63 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -5436,6 +5524,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 190.5 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-0000000000da")
 		)
@@ -5506,6 +5605,17 @@
 		)
 		(property "Description" ""
 			(at 190.5 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 190.5 119.38 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5592,6 +5702,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783"
+			(at 250.19 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-0000000000e5")
 		)
@@ -5662,6 +5783,17 @@
 		)
 		(property "Description" ""
 			(at 261.62 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 261.62 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5748,6 +5880,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C318884"
+			(at 180.34 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-0000000000f1")
 		)
@@ -5818,6 +5961,17 @@
 		)
 		(property "Description" ""
 			(at 180.34 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C318884"
+			(at 180.34 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5916,6 +6070,17 @@
 			)
 		)
 		(property "MPN" "LSM6DS3TR-C"
+			(at 250.19 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C967633"
 			(at 250.19 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -6040,6 +6205,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 237.49 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-00000000011e")
 		)
@@ -6110,6 +6286,17 @@
 		)
 		(property "Description" ""
 			(at 250.19 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 250.19 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6196,6 +6383,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 95.25 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-00000000012a")
 		)
@@ -6266,6 +6464,17 @@
 		)
 		(property "Description" ""
 			(at 119.38 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 119.38 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6352,6 +6561,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 119.38 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-000000000134")
 		)
@@ -6422,6 +6642,17 @@
 		)
 		(property "Description" ""
 			(at 144.78 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 144.78 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6508,6 +6739,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 144.78 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-00000000013f")
 		)
@@ -6529,9 +6771,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-000000000144")
 		(property "Reference" "J2"
@@ -6586,6 +6828,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 281.94 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-000000000145")
 		)
@@ -6625,9 +6878,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-000000000156")
 		(property "Reference" "TP1"
@@ -6682,6 +6935,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 20.32 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-000000000157")
 		)
@@ -6700,9 +6964,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-000000000159")
 		(property "Reference" "TP2"
@@ -6757,6 +7021,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 33.02 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-00000000015a")
 		)
@@ -6775,9 +7050,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-00000000015d")
 		(property "Reference" "TP3"
@@ -6832,6 +7107,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 45.72 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-00000000015e")
 		)
@@ -6850,9 +7136,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-000000000160")
 		(property "Reference" "TP4"
@@ -6907,6 +7193,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 58.42 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-000000000161")
 		)
@@ -6925,9 +7222,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-000000000163")
 		(property "Reference" "TP10"
@@ -6982,6 +7279,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 72.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-000000000164")
 		)
@@ -7000,9 +7308,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-000000000166")
 		(property "Reference" "TP5"
@@ -7057,6 +7365,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 20.32 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-000000000167")
 		)
@@ -7075,9 +7394,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-000000000169")
 		(property "Reference" "TP6"
@@ -7132,6 +7451,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 33.02 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-00000000016a")
 		)
@@ -7150,9 +7480,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-00000000016c")
 		(property "Reference" "TP7"
@@ -7207,6 +7537,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-00000000016d")
 		)
@@ -7225,9 +7566,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-00000000016f")
 		(property "Reference" "TP8"
@@ -7282,6 +7623,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 58.42 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-000000000170")
 		)
@@ -7300,9 +7652,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-000000000172")
 		(property "Reference" "TP9"
@@ -7357,6 +7709,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 72.39 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb000000-0000-4000-8000-000000000173")
 		)
@@ -7375,9 +7738,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-000000000175")
 		(property "Reference" "H1"
@@ -7432,6 +7795,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 119.38 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "esp32s3_sensor"
 				(path "/8f2a1c7e-1111-4a2b-9c3d-000000000000"
@@ -7447,9 +7821,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-000000000176")
 		(property "Reference" "H2"
@@ -7504,6 +7878,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 139.7 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "esp32s3_sensor"
 				(path "/8f2a1c7e-1111-4a2b-9c3d-000000000000"
@@ -7519,9 +7904,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-000000000177")
 		(property "Reference" "H3"
@@ -7576,6 +7961,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 160.02 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "esp32s3_sensor"
 				(path "/8f2a1c7e-1111-4a2b-9c3d-000000000000"
@@ -7591,9 +7987,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa000000-0000-4000-8000-000000000178")
 		(property "Reference" "H4"
@@ -7640,6 +8036,17 @@
 		)
 		(property "Description" ""
 			(at 180.34 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 180.34 20.32 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
