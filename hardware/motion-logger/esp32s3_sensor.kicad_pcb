@@ -133,7 +133,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at 0 1.68 0)
+			(at 2.45 1.5 0)
 			(layer "F.SilkS")
 			(uuid "89763453-6701-415c-a20b-5ecc0017174e")
 			(effects
@@ -2314,7 +2314,7 @@
 		(descr "SMD pad as test Point, diameter 1.5mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP4"
-			(at 0 -1.648 90)
+			(at -1.45 -3.05 90)
 			(layer "F.SilkS")
 			(uuid "4594a2d0-17c7-4b55-83a1-27986e4bae32")
 			(effects
@@ -3293,7 +3293,7 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U3"
-			(at 1.55 -2.9 90)
+			(at 0 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "b6ec7b45-40d3-46d7-8356-ce8a5e2601b8")
 			(effects
@@ -3994,7 +3994,7 @@
 		(descr "SMD pad as test Point, diameter 1.5mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP3"
-			(at 0 -1.648 90)
+			(at 0 -2 90)
 			(layer "F.SilkS")
 			(uuid "5755f45a-fcb9-4c6b-ba7b-37423ae1db68")
 			(effects
@@ -4498,7 +4498,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D2"
-			(at 0 -1.43 0)
+			(at 2.7875 0.01 0)
 			(layer "F.SilkS")
 			(uuid "bc23eeb6-2413-4ee9-bbab-e9efc4bd1106")
 			(effects
@@ -5134,7 +5134,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D1"
-			(at 0 -1.43 0)
+			(at 2.7875 0.09 0)
 			(layer "F.SilkS")
 			(uuid "1db6a9da-869c-492f-84e9-53d1f760a6a9")
 			(effects
@@ -5648,7 +5648,7 @@
 		(descr "2.4 GHz Wi-Fi and Bluetooth module  https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
 		(tags "2.4 GHz Wi-Fi and Bluetooth module")
 		(property "Reference" "U1"
-			(at -10.5 11.4 90)
+			(at 11.25 9.74 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "beef0a94-f3a8-4941-9a64-b47650e4316e")
@@ -6722,7 +6722,7 @@
 		(descr "SMD pad as test Point, diameter 1.5mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP6"
-			(at 0 -1.648 90)
+			(at -2 -0.05 180)
 			(layer "F.SilkS")
 			(uuid "01eb339e-8956-419f-8cbf-749e5516a9df")
 			(effects
@@ -6938,7 +6938,7 @@
 		(descr "SMD pad as test Point, diameter 1.5mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP5"
-			(at 0 -1.648 90)
+			(at -3 -0.55 90)
 			(layer "F.SilkS")
 			(uuid "4aa8a8d4-d6dc-430c-a86e-b05cff27bccc")
 			(effects
@@ -7046,7 +7046,7 @@
 		(descr "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf")
 		(tags "usb usb-c 2.0 pd")
 		(property "Reference" "J1"
-			(at 0 -5.645 0)
+			(at 6.5 -1 0)
 			(layer "F.SilkS")
 			(uuid "c244ca6c-984d-45e6-b52a-a1c90209e20a")
 			(effects
@@ -7617,7 +7617,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R4"
-			(at 0 -1.43 0)
+			(at 2.325 0 0)
 			(layer "F.SilkS")
 			(uuid "ce81585e-2d37-4977-a081-da2fe2fb43f7")
 			(effects
@@ -7774,7 +7774,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R5"
-			(at 0 -1.43 0)
+			(at 2.325 0 0)
 			(layer "F.SilkS")
 			(uuid "81a5300c-fc66-4362-93de-ce7ea6306893")
 			(effects
@@ -8659,14 +8659,6 @@
 		(net "GND")
 		(uuid "eded1d3f-a0b8-45cb-bdb9-0f3ee673290f")
 	)
-	(segment
-		(start 113.5 105.5)
-		(end 113.4 105.6)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "f7014c48-a192-4e80-bce6-568b2d5aff20")
-	)
 	(via
 		(at 101.425 81.75)
 		(size 0.6)
@@ -9010,14 +9002,6 @@
 		(layer "B.Cu")
 		(net "/VBUS")
 		(uuid "e698f0c4-f750-422b-aef4-edd32387fac6")
-	)
-	(segment
-		(start 106.6 98.5)
-		(end 107 98.5)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/EN")
-		(uuid "07443254-d3ed-4a52-891d-92abed003f8d")
 	)
 	(segment
 		(start 125.4 101.55)
@@ -9786,14 +9770,6 @@
 		(layer "F.Cu")
 		(net "/USB_D+")
 		(uuid "34d1b142-0941-420e-902d-a04278ae4527")
-	)
-	(segment
-		(start 120.95 102.5)
-		(end 120.95 102.05)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/USB_D+")
-		(uuid "36671e73-0a38-4bf4-9fd6-ec91f8ba9acb")
 	)
 	(segment
 		(start 109.49 84.01)
