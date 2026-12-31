@@ -188,6 +188,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "761839a2-c47d-4ff3-ae80-793e6c4ed991")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000046")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -364,6 +377,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e9953274-18da-470b-8c71-647d1083a724")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C51118"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f6c438a-2b5b-4524-a7bc-8fb5e75a0139")
 			(effects
 				(font
 					(size 1 1)
@@ -772,6 +798,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C15849"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebe55ff2-e085-4d06-a572-029aa7e86cf2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-0000000000de")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -921,6 +960,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5fcfb6a4-0105-4bcf-9f9e-7a696488d180")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000172")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -930,6 +982,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -1025,6 +1078,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C318884"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76395543-ed16-46fd-8358-fb21c58d320e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1529,6 +1595,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7df2750b-872e-4e14-83bc-c29ffb64927e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-00000000011d")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -1705,6 +1784,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "04a2d12f-0b00-4a8d-aa94-8a89366836be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C967633"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f3f10e8-f034-40e1-aa54-f8d1f70356a3")
 			(effects
 				(font
 					(size 1 1)
@@ -2055,6 +2147,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e9eb5d4-cb17-4730-bd6b-7ec3b0547f62")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-0000000000d9")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -2212,6 +2317,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3fd51d7-1f6a-422a-9e05-daaa83388fa9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-0000000000ea")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -2361,6 +2479,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4c5cd83-4e6f-44bd-b6b0-d12027765ab4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000160")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -2370,6 +2501,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -2477,6 +2609,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3787529f-ac41-49a1-9020-6b0091ef1e6d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000178")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -2486,6 +2631,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -2579,6 +2725,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C318884"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "defdde7b-0e69-4d56-9d79-3755261d566e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3083,6 +3242,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe3c902f-40e9-4578-ab6e-1ffb2365edb0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-0000000000e4")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -3232,6 +3404,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f4baf3c-bceb-4564-8d26-86b039c8e8f8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000159")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -3241,6 +3426,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -3367,6 +3553,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bdd9e0e6-cbb4-48c3-bfbc-3498df28116c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7519"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f4c61b3-eb9c-48b9-85e5-1410df5c0eec")
 			(effects
 				(font
 					(size 1 1)
@@ -3735,6 +3934,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C23186"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f756d7be-c2da-4354-bf8a-3e4017a5affb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000034")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -3892,6 +4104,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea945a85-daa8-4853-9517-fb67dd0a1aa4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000129")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -4041,6 +4266,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80f5c34b-286d-4882-b655-f6f1f0ec6c9e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-00000000015d")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -4050,6 +4288,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -4169,6 +4408,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b12b629-9e0c-44a9-9396-59567e8522b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000176")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -4178,6 +4430,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -4283,6 +4536,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b572df04-769e-4174-b773-1f81c0701f9e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000175")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -4292,6 +4558,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -4390,6 +4657,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "59f79387-c0d9-46eb-8a3f-afd9f37d58af")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23186"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb7840f5-8df5-4085-bd1d-c22594ffd538")
 			(effects
 				(font
 					(size 1 1)
@@ -4547,6 +4827,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "40725e36-f99a-4d8a-a47f-6016733c68fa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d139afd7-9afc-4206-936c-c375f3686d68")
 			(effects
 				(font
 					(size 1 1)
@@ -4762,6 +5055,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0adb8ff1-4995-4996-9e2e-05d724da6998")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000123")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -4912,6 +5218,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "13ea86e3-4fe1-49cc-b802-1fd6ab226966")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2f0dd75-1680-4d80-b388-e1cb4710ac54")
 			(effects
 				(font
 					(size 1 1)
@@ -5076,6 +5395,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11214e6a-878d-4271-bc33-e1370bab1aeb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000177")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -5085,6 +5417,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -5183,6 +5516,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6253c6b0-54f4-427f-9684-046a5304344c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a6d87f2-fec2-4c12-a366-b3a1e4f54525")
 			(effects
 				(font
 					(size 1 1)
@@ -5398,6 +5744,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0382e34-d3ce-49ea-9ff9-a59e04e1e8ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000144")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -5407,7 +5766,7 @@
 				(pins "1" "2" "3" "4" "5" "6" "7" "8")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -5711,12 +6070,25 @@
 				)
 			)
 		)
-		(property "MPN" "ESP32-S3-WROOM-1-N8"
+		(property "MPN" "ESP32-S3-WROOM-1-N8R8"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bc554514-01d8-4134-bb4a-43f92552a2e4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2913201"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f52809e1-26f8-403e-bc66-e758651714ca")
 			(effects
 				(font
 					(size 1 1)
@@ -6662,6 +7034,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40e62404-5f16-49fb-9925-74be34385007")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-00000000016c")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -6671,6 +7056,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -6770,6 +7156,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cca91cd2-797b-4321-9232-f5fcb326f113")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000169")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -6779,6 +7178,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -6878,6 +7278,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51ce74be-e82e-44fe-a232-880abd998c28")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000163")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -6887,6 +7300,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -6986,6 +7400,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40a7307d-4b0a-4f03-b77f-0c72efdfe6cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000166")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -6995,6 +7422,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -7113,6 +7541,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "366333bb-1a44-4e9d-b5c9-20982845088b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C165948"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4bd965d8-8c70-47f5-9b8e-5fb8c260dcb0")
 			(effects
 				(font
 					(size 1 1)
@@ -7557,6 +7998,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b251059e-4449-4f94-9109-39e3042855df")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000156")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -7566,6 +8020,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -7666,6 +8121,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "217fd726-fed3-48ab-b2fd-e346a7eb1ecf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "35c278cf-044d-409f-8f1b-e95061ef0eab")
 			(effects
 				(font
 					(size 1 1)
@@ -7830,6 +8298,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5a3a9b2-ca42-49a3-a1dd-2ea8903cc8ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-000000000139")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -7979,6 +8460,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad43b56a-17d5-4d7d-8653-4068f5221018")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/fa000000-0000-4000-8000-00000000016f")
 		(sheetname "/")
 		(sheetfile "esp32s3_sensor.kicad_sch")
@@ -7988,6 +8482,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
