@@ -4115,6 +4115,7 @@
 		(property "Reference" "H2"
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "3583bb45-1be1-410e-ae6c-dcc978445ec2")
 			(effects
 				(font
@@ -4706,7 +4707,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C7"
-			(at 0 -1.43 0)
+			(at -3.275 0 0)
 			(layer "F.SilkS")
 			(uuid "a41f01a8-5fae-4a48-83fc-290ae124d069")
 			(effects
@@ -5648,7 +5649,7 @@
 		(descr "2.4 GHz Wi-Fi and Bluetooth module  https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
 		(tags "2.4 GHz Wi-Fi and Bluetooth module")
 		(property "Reference" "U1"
-			(at 11.25 9.74 90)
+			(at 10.75 9.74 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "beef0a94-f3a8-4941-9a64-b47650e4316e")
@@ -8042,6 +8043,30 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "328cafc6-dd4d-4130-b06c-19509a19a31e")
+	)
+	(gr_text "3V3\n"
+		(at 133 68.5 0)
+		(layer "F.SilkS")
+		(uuid "6b5fde81-c7df-4041-a911-12186ee40d5b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "GND"
+		(at 133 71 0)
+		(layer "F.SilkS")
+		(uuid "af9b76b0-7cc8-40b6-8b27-141019c5d035")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
 	)
 	(segment
 		(start 107.225 107.95)
